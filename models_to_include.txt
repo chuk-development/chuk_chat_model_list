@@ -1,3 +1,7 @@
+# Removing a model: add it to RETIRED_MODELS in api_server
+# model_info/retired_models.py (successor + reason), then delete it here.
+# Otherwise its old users get "model is not available".
+
 # DEEPSEEK
 deepseek/deepseek-v4.1-flash-1017
 deepseek/deepseek-v4-pro-0813
