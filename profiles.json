@@ -1,0 +1,15 @@
+{
+  "default": "standard",
+  "profiles": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "The best value we found: fast first answer, at least 100 tokens per second, low price. We update it when providers change.",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "providers": ["wafer/us", "inference-net/us", "ionstream/flex"],
+      "min_tps": 100,
+      "max_ttft_ms": 2500,
+      "updated": "2026-11-17"
+    }
+  ]
+}
