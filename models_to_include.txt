@@ -1,6 +1,8 @@
-# Removing a model: add it to RETIRED_MODELS in api_server
-# model_info/retired_models.py (successor + reason), then delete it here.
-# Otherwise its old users get "model is not available".
+# Active models: one OpenRouter id per line.
+# Removing a model: move its line into the RETIRED section at the bottom.
+#   old/id -> new/id   the model that takes over old chats and selections
+#   old/id             no arrow: the server picks the first model of the
+#                      same vendor in this list, else the first model
 
 # DEEPSEEK
 deepseek/deepseek-v4.1-flash-1214
@@ -77,3 +79,8 @@ amazon/ergo-1.0
 
 # BAIDU
 baidu/ernie-5.5-flash-preview
+
+# RETIRED
+deepseek/deepseek-v4-pro-0813 -> deepseek/deepseek-v4.1-flash-1214
+mistralai/devstral-2512 -> mistralai/mistral-large-4-0
+stepfun/step-5-preview -> stepfun/step-5
