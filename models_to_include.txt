@@ -10,6 +10,8 @@ deepseek/deepseek-v4.1-flash-1017
 google/gemma-4-31b-it
 
 # INCLUSIONAI
+inclusionai/ling-3.2-flash
+inclusionai/ling-3.2-air
 inclusionai/ling-3.1-flash
 
 # META
@@ -24,7 +26,6 @@ minimax/minimax-m3
 # MISTRALAI
 mistralai/mistral-large-4-0
 mistralai/mistral-small-2603
-mistralai/devstral-2512
 
 # MOONSHOTAI
 moonshotai/kimi-k3.1-pro
@@ -44,17 +45,21 @@ openai/gpt-oss-20b
 qwen/qwen3.8-2.4t-a95b
 qwen/qwen3.8-flash
 qwen/qwen3.8-27b
+qwen/qwen4-35b-a3b
 
 # REFLECTION
 reflection/beam-1.0-501b-a23b
 
 # STEPFUN
-stepfun/step-5-preview
+stepfun/step-5
 
 # TENCENT
 tencent/hy4
+tencent/hy4-flash
 
 # THINKINGMACHINES
+thinkingmachines/inkling-2-small
+thinkingmachines/inkling-2-mini
 thinkingmachines/inkling
 thinkingmachines/inkling-small
 
@@ -63,5 +68,12 @@ xiaomi/mimo-v2.6-pro
 xiaomi/mimo-v2.6-flash
 
 # Z-AI
+z-ai/glm-5.4
 z-ai/glm-5.3
 z-ai/glm-5.3-flash
+
+# AMAZON
+amazon/ergo-1.0
+
+# BAIDU
+baidu/ernie-5.5-flash-preview
