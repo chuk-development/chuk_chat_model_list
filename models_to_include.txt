@@ -3,8 +3,8 @@
 # Otherwise its old users get "model is not available".
 
 # DEEPSEEK
+deepseek/deepseek-v4.1-flash-1214
 deepseek/deepseek-v4.1-flash-1017
-deepseek/deepseek-v4-pro-0813
 
 # GOOGLE
 google/gemma-4-31b-it
