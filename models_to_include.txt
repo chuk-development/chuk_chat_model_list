@@ -14,7 +14,6 @@ google/gemma-4-31b-it
 # INCLUSIONAI
 inclusionai/ling-3.2-flash
 inclusionai/ling-3.2-air
-inclusionai/ling-3.1-flash
 
 # META
 meta/muse-spark-open
@@ -62,8 +61,6 @@ tencent/hy4-flash
 # THINKINGMACHINES
 thinkingmachines/inkling-2-small
 thinkingmachines/inkling-2-mini
-thinkingmachines/inkling
-thinkingmachines/inkling-small
 
 # XIAOMI
 xiaomi/mimo-v2.6-pro
@@ -84,3 +81,6 @@ baidu/ernie-5.5-flash-preview
 deepseek/deepseek-v4-pro-0813 -> deepseek/deepseek-v4.1-flash-1214
 mistralai/devstral-2512 -> mistralai/mistral-large-4-0
 stepfun/step-5-preview -> stepfun/step-5
+inclusionai/ling-3.1-flash -> inclusionai/ling-3.2-flash
+thinkingmachines/inkling -> thinkingmachines/inkling-2-small
+thinkingmachines/inkling-small -> thinkingmachines/inkling-2-mini
